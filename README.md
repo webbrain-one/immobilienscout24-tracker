@@ -1,3 +1,5 @@
+
+
 Immobilienscout24 Tracker
 =============
 Use this PHP script to track the [Immobilienscout24](http://www.immobilienscout24.de) website for 
@@ -11,9 +13,9 @@ with the database entries.
 
 Prerequisites
 -------
-Create 'config.php' file using the config template 'config.sample.php' file.
+Copy the `config.sample.php` template to `config.php`.
 
-Specify your search keys and your E-Mail sender and receiver address.
+Specify your search parameters (state, city, districts, area, rooms, rent) and your E-Mail subject, sender, and receiver address.
 Keep in mind that this script uses the *mail()* function at the moment.
 
 Installation
